@@ -16,7 +16,7 @@ const Footer = () => {
   };
 
   const handleWhatsAppClick = () => {
-    const phoneNumber = '5541995668454';
+    const phoneNumber = '5541987757181';
     const message = 'Olá! Gostaria de solicitar um orçamento para uniformes corporativos da LP Confecções.';
     const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
     window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
@@ -55,7 +55,7 @@ const Footer = () => {
                 className="bg-lp-royal/20 hover:bg-lp-royal/30 px-3 py-2 sm:px-4 sm:py-2 rounded-lg transition-colors flex items-center space-x-2 text-xs sm:text-sm"
               >
                 <Phone className="h-3 w-3 sm:h-4 sm:w-4" />
-                <span>(41) 99566-8454</span>
+                <span>(41) 98775-7181</span>
               </button>
               
               <button
@@ -104,7 +104,7 @@ const Footer = () => {
               >
                 <Phone className="h-4 w-4 sm:h-5 sm:w-5 text-lp-blue flex-shrink-0" />
                 <div className="text-gray-300 text-xs sm:text-sm">
-                  <p>(41) 99566-8454</p>
+                  <p>(41) 98775-7181</p>
                   <p>(41) 3585-2549</p>
                 </div>
               </button>

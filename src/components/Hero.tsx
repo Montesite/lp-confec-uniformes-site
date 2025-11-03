@@ -22,7 +22,7 @@ const Hero = () => {
   };
 
   const handleWhatsAppClick = () => {
-    const phoneNumber = '5541995668454';
+    const phoneNumber = '5541987757181';
     const message = 'Olá! Gostaria de solicitar um orçamento para uniformes corporativos da LP Confecções.';
     const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
     window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
@@ -96,8 +96,8 @@ const Hero = () => {
               <div className="text-center sm:text-left">
                 <p className="font-semibold text-gray-900 text-xs sm:text-sm">Telefone</p>
                 <p className="text-lp-gray text-xs">
-                  <span className="sm:hidden">(41) 99566-8454</span>
-                  <span className="hidden sm:inline">(41) 99566-8454</span>
+                  <span className="sm:hidden">(41) 98775-7181</span>
+                  <span className="hidden sm:inline">(41) 98775-7181</span>
                 </p>
               </div>
               <div className="text-center sm:text-left">

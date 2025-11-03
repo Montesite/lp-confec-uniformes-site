@@ -3,7 +3,7 @@ import React from 'react';
 import { Phone, Mail, MapPin, Clock, MessageCircle } from 'lucide-react';
 
 const Contact = () => {
-  const phoneNumber = '5541995668454';
+  const phoneNumber = '5541987757181';
   const message = 'Olá! Gostaria de solicitar um orçamento para uniformes corporativos da LP Confecções.';
   
   const handleWhatsAppClick = () => {
@@ -15,7 +15,7 @@ const Contact = () => {
     {
       icon: Phone,
       title: 'Telefones',
-      details: ['(41) 99566-8454', '(41) 3585-2549'],
+      details: ['(41) 98775-7181', '(41) 3585-2549'],
       action: handleWhatsAppClick
     },
     {
@@ -149,7 +149,7 @@ const Contact = () => {
               <div className="space-y-4 text-sm text-gray-600">
                 <div className="bg-gray-50 rounded-lg p-4">
                   <h4 className="font-semibold text-gray-900 mb-2">📱 Nosso número:</h4>
-                  <p className="text-lg font-medium text-gray-900">(41) 99566-8454</p>
+                  <p className="text-lg font-medium text-gray-900">(41) 98775-7181</p>
                 </div>
                 
                 <div className="bg-gray-50 rounded-lg p-4">

@@ -2,7 +2,7 @@
 import React from 'react';
 
 const WhatsAppButton = () => {
-  const phoneNumber = '5541995668454'; // Formato internacional
+  const phoneNumber = '5541987757181'; // Formato internacional
   const message = 'Olá! Gostaria de solicitar um orçamento para uniformes corporativos da LP Confecções.';
   
   const handleWhatsAppClick = () => {
