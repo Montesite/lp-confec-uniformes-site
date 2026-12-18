@@ -19,4 +19,4 @@ Allow: /*.jpg
 Allow: /*.svg
 
 # Sitemap
-Sitemap: https://lpconfeccoes.com.br/sitemap.xml
+Sitemap: https://confeccoeslp.com.br/sitemap.xml
